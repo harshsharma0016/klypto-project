@@ -1,0 +1,10 @@
+NIFTY FUTURES DATA CLEANING REPORT
+=================================
+
+Initial rows: 2550
+Missing values before: 0
+Missing values after: 0
+Invalid OHLC rows removed: 0
+Price outliers removed (IQR): 51
+Timestamps aligned to continuous 5-minute grid
+Rollover duplicate rows removed: 0
